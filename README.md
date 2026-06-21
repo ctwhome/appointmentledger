@@ -26,4 +26,4 @@ Import calendar CSV/ICS → review session ledger → apply client/rate rules �
 
 ## Outreach status
 
-Public landing page scaffold created. Replace the temporary `pilot@example.com` CTA with a Curi-approved email/form before active outreach.
+Public landing page scaffold created. CTA uses ctw@ctwhome.com. Replace with a dedicated form later if conversion volume warrants it.
