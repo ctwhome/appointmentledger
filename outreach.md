@@ -1,6 +1,6 @@
 # AppointmentLedger Client Reachout Pack
 
-Status: ready for first validation outreach once the CTA email/form is replaced.
+Status: ready for first business-development outreach. CTA email is live.
 
 Public page: https://ctwhome.github.io/appointmentledger/
 Repo: https://github.com/ctwhome/appointmentledger
@@ -53,11 +53,11 @@ Subject: Quick question: do you invoice from calendar sessions?
 
 Hi {{first_name}},
 
-I’m validating a tiny tool for appointment-based freelancers who already track billable sessions in Google Calendar but still rebuild invoice ledgers manually in a spreadsheet.
+I’m building a cheaper, narrower alternative for appointment-based freelancers who already track billable sessions in Google Calendar but still rebuild invoice ledgers manually in a spreadsheet.
 
 The first version is deliberately narrow: import calendar export → review sessions/client/rates → export an invoice-ready spreadsheet. No booking/payment/accounting suite.
 
-Do you currently invoice from calendar sessions, or know someone who does? If yes, I’d love to see whether this would save one invoice-day headache. Early pilots can send a sample/redacted calendar export and get a cleaned ledger template back.
+Do you currently invoice from calendar sessions, or know someone who does? If yes, the launch offer is simple: send a sample/redacted calendar export and get a cleaned invoice-ready ledger template back.
 
 Page: https://ctwhome.github.io/appointmentledger/
 
@@ -65,4 +65,4 @@ Page: https://ctwhome.github.io/appointmentledger/
 
 ## Outreach rule
 
-Do not send from Venture Projects without Curi-approved sender identity, final contact email/form, and exact channel. Public page currently uses `ctw@ctwhome.com` as a placeholder.
+Do not send from Venture Projects without Curi-approved sender identity and exact channel. Public page currently uses live contact email `ctw@ctwhome.com`.
