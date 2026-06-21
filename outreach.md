@@ -63,6 +63,18 @@ Page: https://ctwhome.github.io/appointmentledger/
 
 — Jesse / CTW
 
+## Business-development artifact added 2026-06-21
+
+See `prospect_sources.md` for a no-send prospect source pack with:
+
+- checked source lanes for CIOL, NAATI, ATA, Tutor Hunt, Superprof, Fyt, and Noomii;
+- manual qualification rules;
+- interpreter/translator email draft;
+- tutor/private-teacher email draft;
+- LinkedIn DM draft;
+- community/forum post draft;
+- first paid request script for the €49 cleanup pack.
+
 ## Outreach rule
 
 Do not send from Venture Projects without Curi-approved sender identity and exact channel. Public page currently uses live contact email `ctw@ctwhome.com`.
