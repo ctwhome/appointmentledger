@@ -101,6 +101,10 @@ Repo/public file: `sample_cleanup_ledger.csv`.
 
 Use it in outreach only as a concrete artifact, not a promise of accounting/tax correctness. It demonstrates the sellable output columns: source event date, start/end, duration, client/project, service type, currency/rate, line amount, billing status, source event title, missing-info flag, and notes.
 
+## Approval-ready batch artifact
+
+2026-06-22 add-on: see `first_outreach_batch_request.md` for the exact no-send 10-prospect approval request, source queue, qualification checklist, email copy candidate, first-reply questions, and success/kill signals. It also records the current deployment caveat: the local sample ledger is committed but the public sample URL 404s until the repo can be pushed/deployed.
+
 ## First paid request script
 
 If a prospect says yes:

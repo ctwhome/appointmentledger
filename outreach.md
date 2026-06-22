@@ -63,7 +63,7 @@ Page: https://ctwhome.github.io/appointmentledger/
 
 — Jesse / CTW
 
-## Business-development artifact added 2026-06-21
+## Business-development artifact added 2026-06-21/22
 
 See `prospect_sources.md` for a no-send prospect source pack with:
 
@@ -74,6 +74,15 @@ See `prospect_sources.md` for a no-send prospect source pack with:
 - LinkedIn DM draft;
 - community/forum post draft;
 - first paid request script for the €49 cleanup pack.
+
+See `first_outreach_batch_request.md` for the exact approval-ready next step:
+
+- 10 prospects maximum;
+- sender/channel/copy requiring Curi approval;
+- primary interpreter/translator queue with tutor fill-in;
+- qualification checklist;
+- first-reply questions;
+- success/kill signals.
 
 ## Outreach rule
 
