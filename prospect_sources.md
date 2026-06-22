@@ -1,6 +1,6 @@
 # AppointmentLedger No-Send Prospect Source Pack
 
-Updated: 2026-06-21 19:43 CEST
+Updated: 2026-06-22 07:50 CEST
 Status: internal business-development artifact. Do not send messages or scrape/private-enrich without Curi approval.
 
 ## Revenue goal for this pack
@@ -12,6 +12,8 @@ Build a first manual prospect shortlist for the €49 cleanup pack:
 The target is not a broad SaaS pitch. The ask is: “Do you invoice from calendar sessions, and would a €49 cleanup/export save invoice-day admin?”
 
 ## Source lanes checked this run
+
+2026-06-22 add-on: added `prospect_qualification_sheet.csv` to the repo as a no-send spreadsheet schema for manual lead capture. It keeps the list focused on public business info, visible session/rate signals, calendar/booking signals, fit reason, poor-fit risk, and the approval boundary before contact.
 
 | Lane | Source | URL | Live check | Why useful | First filter |
 |---|---|---|---|---|---|
@@ -92,6 +94,12 @@ I’m building a tiny tool/service for people who already track billable session
 The wedge is intentionally small: upload/export calendar CSV/ICS → review clients/rates/missing info → export invoice-ready ledger. No booking, payments, accounting, tax, or client portal.
 
 If you bill clients by appointment/session/hour: what does invoice day look like, and would a €49 manual cleanup/export for one redacted month be useful?
+
+## Sample deliverable asset
+
+Repo/public file: `sample_cleanup_ledger.csv`.
+
+Use it in outreach only as a concrete artifact, not a promise of accounting/tax correctness. It demonstrates the sellable output columns: source event date, start/end, duration, client/project, service type, currency/rate, line amount, billing status, source event title, missing-info flag, and notes.
 
 ## First paid request script
 

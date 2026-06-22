@@ -1,0 +1,5 @@
+source_event_date,start_time,end_time,duration_hours,client_or_project,service_type,rate_currency,rate_amount,line_amount,billing_status,source_event_title,missing_info_flag,notes
+2026-06-01,09:00,10:00,1.00,Acme Language Services,interpreting,EUR,60,60,ready,"Acme interpreting - Maria",,"Example row only; user can redact names before sending"
+2026-06-03,14:00,15:30,1.50,Private Student A,tutoring,EUR,40,60,ready,"Math lesson - Student A",,"Example row only"
+2026-06-05,11:00,12:00,1.00,Unknown client,coaching,EUR,,0,needs_review,"Coaching call",missing rate/client,"Flagged before invoice export"
+2026-06-07,16:00,16:45,0.75,Gym Client B,training,EUR,50,37.5,ready,"PT session - Client B",,"Example row only"

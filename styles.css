@@ -100,6 +100,14 @@ h1 {
   box-shadow: 0 0 0 1px rgba(255, 194, 26, .2), 0 20px 60px rgba(255, 194, 26, .14);
 }
 .cta::after { content: "→"; }
+.secondary {
+  display: inline-flex;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 800;
+  border-bottom: 1px solid rgba(255, 194, 26, .55);
+  margin: 16px 0 0 16px;
+}
 .card {
   background: linear-gradient(180deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .015));
   border: 1px solid var(--line);
@@ -170,6 +178,7 @@ li + li { margin-top: 10px; }
   .wrap { padding: 20px 18px 44px; }
   nav { margin-bottom: 74px; align-items: flex-start; flex-direction: column; }
   .hero, .grid { grid-template-columns: 1fr; }
+  .secondary { margin-left: 0; }
   .hero { min-height: auto; padding-bottom: 64px; }
   h1 { font-size: clamp(48px, 15vw, 76px); }
   .section { margin-top: 74px; }
