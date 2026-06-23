@@ -1,14 +1,15 @@
 # AppointmentLedger Publish Handoff
 
-_Last updated: 2026-06-23 08:06 CEST_
+_Last updated: 2026-06-23 20:12 CEST_
 
-Purpose: unblock the public sample ledger and outreach packet from the local repo state. No outreach should be sent until Curi approves sender/channel/copy.
+Purpose: unblock the public sample ledger, inline sample preview, and outreach packet from the local repo state. No outreach should be sent until Curi approves sender/channel/copy.
 
 ## Current state
 
-- Local branch: `main...origin/main [ahead 5]` after the channel-copy pack commit.
+- Local branch: `main...origin/main [ahead 7]` after the inline sample-preview commit.
 - Public page: `https://ctwhome.github.io/appointmentledger/` returns 200.
 - Public sample file: `https://ctwhome.github.io/appointmentledger/sample_cleanup_ledger.csv` returns 404 because local commits are not pushed.
+- Local page verified at `http://127.0.0.1:8765/` with inline sample-output table and local sample CSV returning 200.
 - Push from cron fails with: `fatal: could not read Username for 'https://github.com': Device not configured`.
 
 ## Local commits waiting to publish
@@ -17,7 +18,9 @@ Purpose: unblock the public sample ledger and outreach packet from the local rep
 2. `cd28eee` — add sample cleanup ledger and prospect qualification sheet.
 3. `eabb99b` — add first outreach batch request.
 4. `9c96c96` — add publish/deploy recovery instructions.
-5. latest local commit — add first-batch channel-specific no-send copy pack.
+5. `45aa0aa` — add first-batch channel-specific no-send copy pack.
+6. `7a5c7ff` — refresh AppointmentLedger prospect evidence.
+7. latest local commit — add inline sample-output preview to the landing page.
 
 ## Publish options
 

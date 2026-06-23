@@ -1,6 +1,6 @@
 # AppointmentLedger No-Send Prospect Source Pack
 
-Updated: 2026-06-23 19:27 CEST
+Updated: 2026-06-23 20:12 CEST
 Status: internal business-development artifact. Do not send messages or scrape/private-enrich without Curi approval.
 
 ## Revenue goal for this pack
@@ -102,6 +102,8 @@ If you bill clients by appointment/session/hour: what does invoice day look like
 Repo/public file: `sample_cleanup_ledger.csv`.
 
 Use it in outreach only as a concrete artifact, not a promise of accounting/tax correctness. It demonstrates the sellable output columns: source event date, start/end, duration, client/project, service type, currency/rate, line amount, billing status, source event title, missing-info flag, and notes.
+
+2026-06-23 20:12 add-on: the local landing page now also includes an inline sample-output preview table, so once pushed the page itself makes the €49 deliverable concrete even if a prospect does not download the CSV. Until GitHub Pages is updated, the public CSV URL still 404s and outreach should not claim the sample download is live.
 
 ## Approval-ready batch artifact
 
