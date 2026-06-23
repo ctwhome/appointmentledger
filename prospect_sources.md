@@ -1,6 +1,6 @@
 # AppointmentLedger No-Send Prospect Source Pack
 
-Updated: 2026-06-22 07:50 CEST
+Updated: 2026-06-23 19:27 CEST
 Status: internal business-development artifact. Do not send messages or scrape/private-enrich without Curi approval.
 
 ## Revenue goal for this pack
@@ -14,6 +14,8 @@ The target is not a broad SaaS pitch. The ask is: “Do you invoice from calenda
 ## Source lanes checked this run
 
 2026-06-22 add-on: added `prospect_qualification_sheet.csv` to the repo as a no-send spreadsheet schema for manual lead capture. It keeps the list focused on public business info, visible session/rate signals, calendar/booking signals, fit reason, poor-fit risk, and the approval boundary before contact.
+
+2026-06-23 scout refresh: reconfirmed that the bottleneck is **not** category proof; it is Curi approval/push/auth and a tiny no-send-to-send batch. Public AppointmentLedger page returns `200`, but the public sample CSV still returns `404` because the local repo is ahead of GitHub Pages. HN gives a direct freelancer quote for the exact workflow: “all I ever enter is what was in my Google Calendar in the first place,” wanting calendar data into a spreadsheet because Zapier/automation and calendar-to-sheets add-ons were unreliable. A 2026 Timescanner HN launch repeats the paid category: freelancer needed to calculate client hours and “easily generate their invoices at the end of the month” without another SaaS, using iCal events as source. Flowlance pricing remains live at `$19/mo`, `$39/mo`, `$99/mo` and explicitly sells calendar-to-invoice for tutors/session solopreneurs.
 
 | Lane | Source | URL | Live check | Why useful | First filter |
 |---|---|---|---|---|---|
