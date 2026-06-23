@@ -128,6 +128,129 @@ h1 {
 }
 .section { margin-top: 112px; }
 .section.compact { margin-top: 20px; }
+.demo-card {
+  display: grid;
+  grid-template-columns: minmax(240px, .62fr) minmax(0, 1.38fr);
+  gap: 28px;
+  align-items: center;
+  padding: 34px;
+  border: 1px solid var(--line);
+  border-radius: 34px;
+  background:
+    radial-gradient(circle at 78% 20%, rgba(255, 194, 26, .18), transparent 20rem),
+    linear-gradient(135deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .015));
+  overflow: hidden;
+}
+.demo-flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  gap: 14px;
+  align-items: center;
+}
+.demo-screen {
+  min-height: 256px;
+  padding: 14px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 22px;
+  background: rgba(0,0,0,.34);
+  box-shadow: inset 0 1px rgba(255,255,255,.08), 0 22px 55px rgba(0,0,0,.28);
+  animation: screenPulse 6s ease-in-out infinite;
+}
+.app-screen { animation-delay: .65s; }
+.ledger-screen { animation-delay: 1.3s; }
+.screen-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+.screen-bar span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.2);
+}
+.screen-bar strong { margin-left: 6px; color: #fff; }
+.event, .rule-row {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.055);
+  border-left: 3px solid var(--accent);
+  animation: rowLift 6s ease-in-out infinite;
+}
+.event-two, .rule-row.warn { animation-delay: .35s; border-left-color: var(--accent-2); }
+.event-three, .rule-row:nth-of-type(4) { animation-delay: .7s; border-left-color: var(--green); }
+.event b, .rule-row span { color: var(--accent); font-size: 12px; }
+.event span, .rule-row b, .mini-table b { color: #fff; }
+.rule-row {
+  grid-template-columns: .55fr 1fr auto;
+  align-items: center;
+}
+.rule-row em {
+  color: var(--muted);
+  font-style: normal;
+  font-size: 13px;
+}
+.flow-arrow {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #080808;
+  font-weight: 900;
+  animation: arrowNudge 1.8s ease-in-out infinite;
+}
+.ledger-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(56, 215, 122, .13);
+  border: 1px solid rgba(56, 215, 122, .28);
+}
+.ledger-total span { color: var(--muted); }
+.ledger-total strong { color: var(--green); font-size: 28px; }
+.mini-table {
+  display: grid;
+  grid-template-columns: .7fr 1fr .8fr;
+  gap: 1px;
+  margin-top: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  font-size: 12px;
+}
+.mini-table span, .mini-table b {
+  padding: 10px;
+  background: rgba(255,255,255,.045);
+}
+.mini-table span:nth-child(-n+3) { color: var(--accent); text-transform: uppercase; letter-spacing: .08em; }
+
+@keyframes screenPulse {
+  0%, 100% { transform: translateY(0); border-color: rgba(255,255,255,.14); }
+  45% { transform: translateY(-6px); border-color: rgba(255,194,26,.34); }
+}
+@keyframes rowLift {
+  0%, 100% { transform: translateX(0); background: rgba(255,255,255,.055); }
+  45% { transform: translateX(6px); background: rgba(255,194,26,.085); }
+}
+@keyframes arrowNudge {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(5px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .demo-screen, .event, .rule-row, .flow-arrow { animation: none; }
+}
 h2 {
   font-size: clamp(28px, 3.2vw, 44px);
   line-height: 1.02;
@@ -209,7 +332,8 @@ tbody tr:last-child td { border-bottom: 0; }
 @media (max-width: 860px) {
   .wrap { padding: 20px 18px 44px; }
   nav { margin-bottom: 74px; align-items: flex-start; flex-direction: column; }
-  .hero, .grid, .sample-head { grid-template-columns: 1fr; }
+  .hero, .grid, .sample-head, .demo-card, .demo-flow { grid-template-columns: 1fr; }
+  .flow-arrow { transform: rotate(90deg); animation: none; margin: auto; }
   .secondary { margin-left: 0; }
   .hero { min-height: auto; padding-bottom: 64px; }
   h1 { font-size: clamp(48px, 15vw, 76px); }
