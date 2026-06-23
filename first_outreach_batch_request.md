@@ -45,6 +45,8 @@ Record each candidate in `prospect_qualification_sheet.csv` before outreach. Do 
 
 ## Exact approved-copy candidate
 
+2026-06-23 add-on: see `first_batch_channel_copy.md` for channel-specific no-send copy variants covering interpreter/translator email, tutor/private-teacher email, LinkedIn DM, first positive reply, and the exact approval options. The canonical general email candidate remains below.
+
 Subject: Quick question about monthly session invoices
 
 Hi {{first_name}},

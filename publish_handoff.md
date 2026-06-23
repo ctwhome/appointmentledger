@@ -1,12 +1,12 @@
 # AppointmentLedger Publish Handoff
 
-_Last updated: 2026-06-23 07:18 CEST_
+_Last updated: 2026-06-23 08:06 CEST_
 
 Purpose: unblock the public sample ledger and outreach packet from the local repo state. No outreach should be sent until Curi approves sender/channel/copy.
 
 ## Current state
 
-- Local branch: `main...origin/main [ahead 4]` after this handoff file.
+- Local branch: `main...origin/main [ahead 5]` after the channel-copy pack commit.
 - Public page: `https://ctwhome.github.io/appointmentledger/` returns 200.
 - Public sample file: `https://ctwhome.github.io/appointmentledger/sample_cleanup_ledger.csv` returns 404 because local commits are not pushed.
 - Push from cron fails with: `fatal: could not read Username for 'https://github.com': Device not configured`.
@@ -16,7 +16,8 @@ Purpose: unblock the public sample ledger and outreach packet from the local rep
 1. `a9556e8` — sharpen AppointmentLedger revenue offer.
 2. `cd28eee` — add sample cleanup ledger and prospect qualification sheet.
 3. `eabb99b` — add first outreach batch request.
-4. this handoff commit — add publish/deploy recovery instructions.
+4. `9c96c96` — add publish/deploy recovery instructions.
+5. latest local commit — add first-batch channel-specific no-send copy pack.
 
 ## Publish options
 
@@ -59,6 +60,7 @@ Before sending anything externally, Curi still needs to approve:
 - sender identity/account;
 - channel: email, LinkedIn, directory contact form, or community post;
 - exact copy variant;
-- whether the first batch is interpreter/translator-only or includes tutor fill-ins.
+- whether the first batch is interpreter/translator-only or includes tutor fill-ins;
+- which `first_batch_channel_copy.md` option to use: interpreter/translator-only, mixed appointment-workers, or LinkedIn-only test.
 
 Recommended first batch: 10 prospects maximum; no attachments unless requested; ask only whether calendar-to-invoice cleanup matches their workflow.
