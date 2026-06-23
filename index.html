@@ -15,7 +15,7 @@
         <p class="status">Affordable alternative · appointment-based freelancers</p>
         <h1>Turn calendar appointments into <span class="accent">invoice-ready ledgers.</span></h1>
         <p class="lead">Tutors, interpreters, coaches, trainers, and appointment-based freelancers already track the work in Google Calendar, then waste invoice day rebuilding the same ledger in spreadsheets.</p>
-        <a class="cta" href="mailto:ctw@ctwhome.com?subject=AppointmentLedger%20early%20access&body=Hi%20CTW%2C%0A%0AI%20bill%20from%20calendar%20appointments%20and%20want%20an%20invoice-ready%20ledger.%0A%0AMy%20work%20type%3A%20%0AMy%20calendar%20tool%3A%20%0AHow%20I%20invoice%20today%3A%20%0A%0A">Get early access</a>
+        <a class="cta" href="#early-access">Get early access</a>
         <a class="secondary" href="sample_cleanup_ledger.csv">Download sample cleanup ledger</a>
         <p class="muted">Direct business email is live: ctw@ctwhome.com.</p>
       </div>
@@ -87,12 +87,23 @@
       <h2>Market proof we are building against</h2>
       <ul><li>HN freelancer quote: Google Calendar already contains billable work; invoice day means tallying calendar blocks into a spreadsheet.</li><li>Timescanner proves calendar-to-invoice willingness to pay at €79/year or €399 lifetime.</li><li>WorkHourly proves adjacent tutor/service-pro invoicing willingness to pay with a freemium + $3.99/mo pattern.</li></ul>
     </section>
-    <section class="section">
+    <section class="section" id="early-access">
       <h2>Early access</h2>
       <p class="lead">If this describes your workflow, the first version is available as a narrow paid cleanup/export service while the product is built.</p>
-      <a class="cta" href="mailto:ctw@ctwhome.com?subject=AppointmentLedger%20early%20access&body=Hi%20CTW%2C%0A%0AI%20bill%20from%20calendar%20appointments%20and%20want%20an%20invoice-ready%20ledger.%0A%0AMy%20work%20type%3A%20%0AMy%20calendar%20tool%3A%20%0AHow%20I%20invoice%20today%3A%20%0A%0A">I have this problem</a>
+      <div class="contact-card">
+        <p><strong>Email:</strong> <a href="mailto:ctw@ctwhome.com?subject=AppointmentLedger%20early%20access&body=Hi%20CTW%2C%0A%0AI%20bill%20from%20calendar%20appointments%20and%20want%20an%20invoice-ready%20ledger.%0A%0AMy%20work%20type%3A%20%0AMy%20calendar%20tool%3A%20%0AHow%20I%20invoice%20today%3A%20%0A%0A">ctw@ctwhome.com</a></p>
+        <p class="muted">Send one redacted calendar export and how you invoice today. I will reply with next steps for the €49 cleanup pack.</p>
+        <button class="cta button-cta" type="button" data-copy-email>Copy email address</button>
+      </div>
     </section>
     <div class="footer">© 2026 CTW venture. No accounting, tax, or legal advice. Early-access page v0.</div>
   </main>
+  <script>
+    document.querySelector('[data-copy-email]')?.addEventListener('click', async (event) => {
+      const button = event.currentTarget;
+      try { await navigator.clipboard?.writeText('ctw@ctwhome.com'); } catch (_) {}
+      button.textContent = 'Email copied: ctw@ctwhome.com';
+    });
+  </script>
 </body>
 </html>
